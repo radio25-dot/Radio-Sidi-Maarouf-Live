@@ -1,11 +1,30 @@
-<div align="center">
+# Radio Sidi Maârouf
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Site web officiel et lecteur audio en direct de **Radio Sidi Maârouf** (Casablanca, Maroc), fondée par **Aziz MUSTAPHI**.
 
-  <h1>Built with AI Studio</h2>
+- **Flux audio en direct** : `https://mustaphi.ai.studio//stream.mp3`
+- **Compatibilité multi-plateformes** : ordinateur, tablette, iPhone/iPad (iOS Safari), Android, et application installable (PWA).
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Développement local
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+```bash
+npm install
+npm run dev
+```
 
-</div>
+## Build de production
+
+```bash
+npm run build
+```
+
+Les fichiers statiques prêts pour l'hébergement sont générés dans le dossier `dist/`.
+
+## Déploiement depuis GitHub
+
+Ce projet est une application statique Vite + React + PWA compatible avec la majorité des hébergeurs :
+
+- **Vercel** : Importez votre dépôt GitHub — Framework Preset `Vite`, Build Command `npm run build`, Output Directory `dist`.
+- **Netlify** : Connectez votre dépôt GitHub — Build command `npm run build`, Publish directory `dist`.
+- **Cloudflare Pages** : Connectez votre dépôt GitHub — Build command `npm run build`, Build output directory `dist`.
+- **GitHub Pages** : Publiez le contenu du dossier `dist/` via GitHub Actions.

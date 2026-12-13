@@ -1,0 +1,6 @@
+{
+  "name": "Radio Sidi Maârouf",
+  "description": "La voix de proximité au cœur de Sidi Maârouf, Casablanca — radio en direct fondée par Aziz Mustaphi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0B132B"/>
+  <rect x="28" y="28" width="456" height="456" rx="92" stroke="#1E293B" stroke-width="4"/>
+  <!-- Outer broadcast arcs -->
+  <path d="M124 344C88 296 88 216 124 168" stroke="#2563EB" stroke-width="22" stroke-linecap="round"/>
+  <path d="M388 344C424 296 424 216 388 168" stroke="#2563EB" stroke-width="22" stroke-linecap="round"/>
+  <!-- Inner broadcast arcs -->
+  <path d="M172 308C148 276 148 236 172 204" stroke="#F8FAFC" stroke-width="20" stroke-linecap="round" opacity="0.88"/>
+  <path d="M340 308C364 276 364 236 340 204" stroke="#F8FAFC" stroke-width="20" stroke-linecap="round" opacity="0.88"/>
+  <!-- Studio signal core -->
+  <rect x="228" y="156" width="56" height="128" rx="28" fill="#F8FAFC"/>
+  <path d="M204 252C204 280.719 227.281 304 256 304C284.719 304 308 280.719 308 252" stroke="#D97706" stroke-width="20" stroke-linecap="round"/>
+  <line x1="256" y1="304" x2="256" y2="356" stroke="#D97706" stroke-width="20" stroke-linecap="round"/>
+  <line x1="216" y1="356" x2="296" y2="356" stroke="#F8FAFC" stroke-width="20" stroke-linecap="round"/>
+</svg>
